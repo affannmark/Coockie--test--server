@@ -1,0 +1,28 @@
+{
+  "name": "xmarty-ayush-king-server",
+  "version": "1.0.0",
+  "description": "Multi-Cookie Convo Offline Server with Auto-Recovery",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "messaging",
+    "automation",
+    "facebook",
+    "multi-cookie"
+  ],
+  "author": "xmarty ayush king",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "axios": "^1.6.2",
+    "ws3-fca": "latest",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
